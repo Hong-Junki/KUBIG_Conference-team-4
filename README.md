@@ -4,7 +4,7 @@ KUBIG Conference · E2E with VIBE 4팀
 
 **뉴스·경제 데이터 → 국가별 무력충돌 신규 발생(onset) 위험 예측 → 세계지도 대시보드**
 
-라이브 대시보드: https://hong-junki.github.io/KUBIG_Conference-team-4/
+라이브 대시보드: https://hong-junki.github.io/KUBIG_Conference-team-4/Telegram/index.html
 
 GDELT 뉴스 신호와 경제지표만으로 58개국의 분쟁 신규 발생 확률을 매시간 산출하고, 세계지도와 한국어 브리핑 대시보드로 보여주는 E2E 파이프라인. 2014년~현재, 국가 x 일 단위.
 
@@ -49,7 +49,7 @@ PR-AUC 0.173은 무작위 기준(양성률 6.9%)의 약 2.5배다. 위험 상위
 
 ## 대시보드
 
-https://hong-junki.github.io/KUBIG_Conference-team-4/
+https://hong-junki.github.io/KUBIG_Conference-team-4/Telegram/index.html
 
 - 세계지도(지구본/평면)에 국가별 위험도 표시 + 국가 상세 패널(모델 확률·신호)
 - GDELT·Telegram 기반 LLM 한국어 요약 브리핑, 한국어 검색(국가명·키워드)
